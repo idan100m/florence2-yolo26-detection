@@ -1,0 +1,12 @@
+# data and training outputs
+dataset/
+flickr30k/
+runs/
+*.pt
+*.onnx
+*.zip
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/

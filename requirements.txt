@@ -1,0 +1,10 @@
+ultralytics>=8.4
+transformers==4.49.0
+torch
+timm
+einops
+pillow
+datasets
+matplotlib
+onnx
+onnxruntime
