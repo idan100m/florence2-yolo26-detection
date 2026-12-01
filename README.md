@@ -31,6 +31,8 @@ Validation set: 3,283 images, 12,767 boxes.
 
 Augmentation improved mAP50 by about 12 points.
 
+The table shows the run saved in this notebook. An earlier run of the same pipeline reached mAP50 0.472 → 0.596 (vehicle 0.249 → 0.387), so results vary slightly between runs.
+
 ![training curves](assets/training_curves.png)
 
 **Limitations:** vehicles are much weaker than people. Flickr30k is mostly photos of people, so the dataset is very imbalanced (only 150 val images contain vehicles). The labels also come from Florence-2, so its mistakes become training data.
